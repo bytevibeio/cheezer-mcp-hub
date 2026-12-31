@@ -5,8 +5,7 @@
   "website": "https://justpark.com/",
   "url": "https://mcp.justpark.com/mcp",
   "category": "travel",
-  "signIn": ["oauth"],
-  "access": "approval",
+  "signIn": ["none"],
   "reviewed": true,
   "known": 3
 }

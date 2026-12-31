@@ -5,8 +5,7 @@
   "website": "https://jobtoday.com/",
   "url": "https://mcp.jobtoday.com/mcp",
   "category": "business",
-  "signIn": ["oauth"],
-  "access": "approval",
+  "signIn": ["none"],
   "reviewed": true,
   "known": 3
 }
