@@ -3,9 +3,9 @@
   "description": "See your courses, test results and rank at NEETprep, for India's medical entrance exam.",
   "publisher": "NEETprep",
   "website": "https://neetprep.com/",
-  "url": "https://mcp.neetprep.com/mcp",
+  "url": "https://api.neetprep.com/mcp",
   "category": "knowledge",
-  "signIn": ["none"],
+  "signIn": ["oauth"],
   "reviewed": true,
   "searchText": "medicine, healthcare"
 }

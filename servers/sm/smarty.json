@@ -5,7 +5,27 @@
   "website": "https://www.smarty.com/",
   "url": "https://mcp.api.smarty.com",
   "category": "data",
-  "signIn": ["none"],
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "auth_id",
+      "label": "Smarty Auth ID",
+      "hint": "In your Smarty account, under API Keys.",
+      "secret": true,
+      "in": "header",
+      "header": "Auth-Id",
+      "template": "{value}"
+    },
+    {
+      "id": "auth_token",
+      "label": "Smarty Auth Token",
+      "hint": "Beside the Auth ID.",
+      "secret": true,
+      "in": "header",
+      "header": "Auth-Token",
+      "template": "{value}"
+    }
+  ],
   "reviewed": true,
   "known": 2,
   "searchText": "Smarty. Verify, standardize, and enrich US and international addresses with Smarty's address APIs."

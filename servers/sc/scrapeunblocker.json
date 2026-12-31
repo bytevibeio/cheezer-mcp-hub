@@ -6,7 +6,18 @@
   "repository": "https://github.com/ScrapeUnblocker/scrapeunblocker-mcp-remote",
   "url": "https://mcp.scrapeunblocker.com/mcp",
   "category": "data",
-  "signIn": ["none"],
+  "signIn": ["key"],
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "ScrapeUnblocker API key",
+      "hint": "In your account at app.scrapeunblocker.com.",
+      "secret": true,
+      "in": "header",
+      "header": "Authorization",
+      "template": "Bearer {value}"
+    }
+  ],
   "reviewed": true,
   "searchText": "Web search and content extraction for AI: Google results, any page as Markdown or JSON"
 }

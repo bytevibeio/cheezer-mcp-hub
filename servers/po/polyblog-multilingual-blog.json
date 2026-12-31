@@ -6,6 +6,6 @@
   "repository": "https://github.com/polyblog-io/claude-plugin",
   "url": "https://mcp.polyblog.io/mcp",
   "category": "marketing",
-  "signIn": ["none"],
+  "signIn": ["oauth"],
   "stars": 0
 }

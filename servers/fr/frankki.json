@@ -3,9 +3,9 @@
   "description": "Check an address and what it costs to have FrankKi print and post a letter.",
   "publisher": "FrankKi",
   "website": "https://frankki.app/",
-  "url": "https://mcp.frankki.app/",
+  "url": "https://mcp.frankki.app/api/mcp/v1",
   "category": "communication",
-  "signIn": ["none"],
+  "signIn": ["oauth"],
   "reviewed": true,
   "searchText": "FrankKi. The agentic layer of letters. Agents send real printed mail worldwide, German compliance built in."
 }

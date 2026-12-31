@@ -6,7 +6,7 @@
   "repository": "https://github.com/gondola-ai/gondola-mcp",
   "url": "https://mcp.gondola.ai/mcp",
   "category": "travel",
-  "signIn": ["none"],
+  "signIn": ["oauth"],
   "reviewed": true,
   "known": 1,
   "stars": 13,

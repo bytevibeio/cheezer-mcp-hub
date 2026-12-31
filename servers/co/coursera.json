@@ -5,7 +5,8 @@
   "website": "https://www.coursera.org/",
   "url": "https://api.coursera.com/mcp",
   "category": "knowledge",
-  "signIn": ["none"],
+  "signIn": ["oauth"],
+  "access": "approval",
   "reviewed": true,
   "known": 7
 }

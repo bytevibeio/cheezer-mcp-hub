@@ -6,6 +6,6 @@
   "repository": "https://github.com/supovia/claude-plugin",
   "url": "https://mcp.supovia.com/mcp",
   "category": "communication",
-  "signIn": ["none"],
+  "signIn": ["oauth"],
   "stars": 0
 }

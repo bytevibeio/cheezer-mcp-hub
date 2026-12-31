@@ -6,6 +6,6 @@
   "repository": "https://github.com/appskyline/claude-plugin",
   "url": "https://mcp.appskyline.com/mcp",
   "category": "marketing",
-  "signIn": ["none"],
+  "signIn": ["oauth"],
   "stars": 0
 }

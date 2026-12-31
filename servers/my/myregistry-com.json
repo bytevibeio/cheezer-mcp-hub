@@ -5,7 +5,8 @@
   "website": "https://myregistry.com/",
   "url": "https://mcp.myregistry.com/mcp/v2",
   "category": "lifestyle",
-  "signIn": ["none"],
+  "signIn": ["oauth"],
+  "access": "approval",
   "reviewed": true,
   "known": 3
 }

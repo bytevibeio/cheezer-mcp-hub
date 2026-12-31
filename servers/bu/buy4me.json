@@ -5,6 +5,7 @@
   "website": "https://buy4me.ai/",
   "url": "https://mcp.buy4me.ai/mcp",
   "category": "commerce",
-  "signIn": ["none"],
+  "signIn": ["oauth"],
+  "access": "approval",
   "reviewed": true
 }

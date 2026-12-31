@@ -5,7 +5,8 @@
   "website": "https://wubble.ai/",
   "url": "https://mcp.wubble.ai/mcp",
   "category": "media",
-  "signIn": ["none"],
+  "signIn": ["oauth"],
+  "access": "approval",
   "reviewed": true,
   "searchText": "Wubble. Create, inspect, and manage Wubble music, speech, voice, and sound-effect requests through MCP."
 }

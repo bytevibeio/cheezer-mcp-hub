@@ -6,6 +6,6 @@
   "repository": "https://github.com/multilocale/claude-plugin",
   "url": "https://mcp.multilocale.com/mcp",
   "category": "development",
-  "signIn": ["none"],
+  "signIn": ["oauth"],
   "stars": 0
 }
