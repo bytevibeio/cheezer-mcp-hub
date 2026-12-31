@@ -1,0 +1,10 @@
+{
+  "name": "Peeve",
+  "description": "Answer customers' questions that need a person, look up customers and manage support work in Peeve.",
+  "publisher": "Peeve",
+  "website": "https://peeve.ai/",
+  "url": "https://mcp.peeve.ai/mcp",
+  "category": "business",
+  "signIn": ["oauth"],
+  "searchText": "customer support help desk helpdesk tickets hand-offs inbox zendesk freshdesk intercom"
+}
