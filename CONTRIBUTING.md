@@ -129,7 +129,7 @@ VS Code knows the form of the files from `schema.json` and helps while you write
 
 ## What happens then
 
-A check reads every file and says at the line what is wrong. Then a maintainer looks at the server: who makes it, what its tools do, whether the text is right. We may shorten or change a text.
+Within the hour a check reads every file and says beside your proposal what is wrong. Then a maintainer looks at the server: who makes it, what its tools do, whether the text is right. We may shorten or change a text.
 
 The check also stays red, with a note, where a maintainer has to look twice: when the name, the maker or the address of a reviewed server changes, when something is taken out, when a name is like another one's, and for every file that is no server and no logo. That is no mistake of yours, and you need not do anything.
 

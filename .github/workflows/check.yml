@@ -1,56 +1,44 @@
 name: Check
 
-# `pull_request_target` takes this file and the scripts from main, so a proposal cannot change what
-# checks it. In return nothing of a proposal may ever be run here: its files are read, no more
-# (scripts/proposal.sh). The token can only read, and there are no secrets.
+# Proposals are looked at from here, on main, twice an hour (scripts/proposals.mjs): on `pull_request`
+# a proposal would bring along the check it has to pass, and GitHub blocks `pull_request_target` in
+# public repositories. In return nothing of a proposal may ever be run here: its files are read, no
+# more. The token can read, and show a check beside a proposal. There are no secrets.
 on:
-  pull_request_target:
-    branches: [main]
   push:
     branches: [main]
+  schedule:
+    - cron: "13,43 * * * *"
 
 permissions:
   contents: read
 
 jobs:
-  check:
+  files:
     name: Files
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-          fetch-depth: 0
-      - name: Every file
-        if: github.event_name == 'push'
-        run: node scripts/check.mjs
-      - name: Every file, and what this change does
-        if: github.event_name != 'push'
-        env:
-          NUMBER: ${{ github.event.number }}
-          FROM: ${{ github.event.pull_request.author_association }}
-        run: |
-          case "$FROM" in
-            OWNER|MEMBER|COLLABORATOR) outsider= ;;
-            *) outsider=--outsider ;;
-          esac
-          bash scripts/proposal.sh "$NUMBER" ../proposal
-          node scripts/check.mjs --folder ../proposal --since "$(git rev-parse HEAD)" $outsider
+      - run: node scripts/check.mjs
 
-  ask:
-    name: Say hello to the servers
-    if: github.event_name != 'push'
+  proposals:
+    name: Proposals
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
+    concurrency: proposals
+    permissions:
+      contents: read
+      pull-requests: read
+      checks: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
           fetch-depth: 0
-      # What they answer stands on this run's page. A silent one fails nothing: a person decides.
       - env:
-          NUMBER: ${{ github.event.number }}
-        run: |
-          bash scripts/proposal.sh "$NUMBER" ../proposal
-          node scripts/ask.mjs --folder ../proposal --since "$(git rev-parse HEAD)"
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/proposals.mjs
