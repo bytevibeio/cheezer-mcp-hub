@@ -1,0 +1,25 @@
+{
+  "name": "LinkedCamp",
+  "description": "Build LinkedIn and email outreach campaigns, manage leads, triage the unified inbox, and pull reports from your LinkedCamp workspace.",
+  "url": "https://mcp.linkedcamp.com/mcp",
+  "category": "sales",
+  "signIn": [
+    "oauth",
+    "key"
+  ],
+  "publisher": "LinkedCamp",
+  "website": "https://www.linkedcamp.com",
+  "fields": [
+    {
+      "id": "api_key",
+      "label": "LinkedCamp API key",
+      "hint": "Create an API key at https://app.linkedcamp.com/settings/integrations?type=api.",
+      "secret": true,
+      "optional": true,
+      "in": "header",
+      "header": "X-Api-Key",
+      "template": "{value}"
+    }
+  ],
+  "searchText": "linkedin linkedin-automation outreach cold-email lead-generation sales sales-engagement crm campaigns inbox agency"
+}
