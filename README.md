@@ -6,7 +6,7 @@
 
 <p align="center">
   About 17,800 MCP servers, one small file each.<br>
-  <a href="https://cheezer.ai/mcp-servers/">Search all servers</a> ·
+  <a href="https://cheezer.ai/mcp-hub/">Search all servers</a> ·
   <a href="https://cheezer.ai/app#mcp">Open the hub</a> ·
   <a href="#add-a-server">Add a server</a> ·
   <a href="#correct-or-remove-an-entry">Correct an entry</a> ·
@@ -59,7 +59,7 @@ You make one of these servers and do not want it here? Say so in an issue or wri
 | `schema.json` | The form of a file, for your editor |
 | `scripts/check.mjs` | The check every change has to pass: `node scripts/check.mjs` |
 
-Only looking for a server? [Search them all on our site](https://cheezer.ai/mcp-servers/). The well-known ones have a page each there, with the lines that add them to Claude Code, Codex, Grok Build or OpenCode.
+Only looking for a server? [Search them all on our site](https://cheezer.ai/mcp-hub/). The well-known ones have a page each there, with the lines that add them to Claude Code, Codex, Grok Build or OpenCode.
 
 You may use the list for something of your own. For example, every server for messages and mail that needs no sign-in:
 
