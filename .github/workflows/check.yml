@@ -1,12 +1,19 @@
 name: Check
 
-# Proposals are looked at from here, on main, twice an hour (scripts/proposals.mjs): on `pull_request`
-# a proposal would bring along the check it has to pass, and GitHub blocks `pull_request_target` in
-# public repositories. In return nothing of a proposal may ever be run here: its files are read, no
-# more. The token can read, and show a check beside a proposal. There are no secrets.
+# Proposals are looked at from here, on main (scripts/proposals.mjs): on `pull_request` a proposal would
+# bring along the check it has to pass, and GitHub blocks `pull_request_target` in public repositories.
+# So it is started by what happens around a proposal: somebody copies the list, which everyone does
+# before the first one, writes a comment or gives a star. The clock finds the rest, often hours late.
+# In return nothing of a proposal may ever be run here: its files are read, no more. The token can read,
+# and show a check beside a proposal. There are no secrets.
 on:
   push:
     branches: [main]
+  fork:
+  issue_comment:
+    types: [created]
+  watch:
+    types: [started]
   schedule:
     - cron: "13,43 * * * *"
 
@@ -25,8 +32,19 @@ jobs:
           persist-credentials: false
       - run: node scripts/check.mjs
 
+  # Whoever has just copied the list has not proposed anything yet.
+  wait:
+    name: Ten minutes to write it
+    if: github.event_name == 'fork'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - run: sleep 600
+
   proposals:
     name: Proposals
+    needs: wait
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     concurrency: proposals

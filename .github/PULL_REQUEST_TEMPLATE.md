@@ -1,4 +1,4 @@
-<!-- Thank you! Within the hour a check looks at it and says what is wrong, if anything is. -->
+<!-- Thank you! Some minutes later a check says what is wrong, if anything is. It does not come? A comment below starts it. -->
 
 **Which server is it, and what does this change?**
 

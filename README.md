@@ -36,7 +36,7 @@ You need no tools and no clone, only a GitHub account.
    ```
 
    This one is `servers/ac/acme.json`. [What each line means](CONTRIBUTING.md#what-stands-in-a-file)
-2. **Propose it** as a pull request. Within the hour a check beside it tells you what is wrong, if anything is.
+2. **Propose it** as a pull request. Some minutes later a check beside it tells you what is wrong, if anything is. It does not come? A comment under your proposal starts it.
 3. **We look at it.** Once it is merged, it is in the hub within minutes.
 4. **Give the list a star, please.** The button is at the top of this page. The more stars it has, the more people find it, and your server with it.
 
