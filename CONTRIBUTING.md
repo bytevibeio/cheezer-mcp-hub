@@ -7,6 +7,7 @@ Thank you for helping. The short way is in the [README](README.md#add-a-server).
 - [What stands in a file](#what-stands-in-a-file)
 - [A server that wants a key](#a-server-that-wants-a-key)
 - [The logo](#the-logo)
+- [The license](#the-license)
 - [Check it yourself](#check-it-yourself)
 - [What happens then](#what-happens-then)
 
@@ -106,6 +107,14 @@ A part of the address works too. `{company}` in `url` is then replaced by what t
 ## The logo
 
 `icons/<first two characters>/<id>.webp`, 64 by 64 pixels, WebP, at most 6 KB. If you leave it out, we add it.
+
+## The license
+
+What you add comes under the [license of this repository](LICENSE), like the rest of the list: others may use it for everything that is not commercial.
+
+The MCP Hub is part of Cheezer AI, a paid service. So **you also allow Cheezer AI to use, change and publish what you add in any way, commercially too, everywhere, for good and free of charge, and to let others do so.** It stays yours, and elsewhere you may do with it what you like.
+
+Please send only what you wrote yourself or may pass on like this. You agree to all of this when you send a pull request or a form.
 
 ## Check it yourself
 

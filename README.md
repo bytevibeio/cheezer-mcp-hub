@@ -61,7 +61,7 @@ You make one of these servers and do not want it here? Say so in an issue or wri
 
 Only looking for a server? [Search them all on our site](https://cheezer.ai/mcp-hub/). The well-known ones have a page each there, with the lines that add them to Claude Code, Codex, Grok Build or OpenCode.
 
-You may use the list for something of your own. For example, every server for messages and mail that needs no sign-in:
+You may use the list for something of your own that is not commercial, if you name Cheezer AI with a link to this page. For example, every server for messages and mail that needs no sign-in:
 
 ```sh
 git clone --depth 1 https://github.com/bytevibeio/cheezer-mcp-hub && cd cheezer-mcp-hub
@@ -72,5 +72,6 @@ jq -r 'select(.category == "communication" and .signIn[0] == "none") | "\(.name)
 
 - **The makers run these servers, not we.** Their own terms, prices and privacy rules apply. `"reviewed": true` says that we looked at a server and described it in our own words. It is no guarantee: read what a tool does before you let it act for you.
 - **Names and logos belong to their owners.** They are here to show which service is meant. Nobody here speaks for the makers.
-- **The files are under the [MIT License](LICENSE)**, except for names and logos. How well known a maker is (`known`) comes from the [Majestic Million](https://majestic.com/reports/majestic-million) (CC BY 3.0), and some of the search texts from the [official MCP Registry](https://registry.modelcontextprotocol.io) (CC0).
+- **The list is free for everything that is not commercial**, under the license [CC BY-NC 4.0](LICENSE): use it, share it and change it, and name Cheezer AI with a link to this page. For commercial use, write to support@cheezer.ai first. Looking up a server here and connecting it is free for everybody, at work too.
+- **Not all of it is ours.** Most descriptions in files without `reviewed` are their makers' own. How well known a maker is (`known`) comes from the [Majestic Million](https://majestic.com/reports/majestic-million) (CC BY 3.0), and some of the search texts from the [official MCP Registry](https://registry.modelcontextprotocol.io) (CC0). The scripts are under the [MIT License](scripts/LICENSE).
 - **Never put a key, a password or a personal address into a file.** This repository is public. A server that only you should see belongs in the hub under "Add a server": there it stays private.
